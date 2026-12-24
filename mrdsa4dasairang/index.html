@@ -1,0 +1,782 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mrdsa4大赛_机器人与智能车赛事_青少年科技挑战</title>
+<meta name="description" content="mrdsa4大赛官方品牌站，聚焦机器人智能车赛事介绍、赛程发布、参赛指南、往届风采与最新资讯，助力青少年科技挑战与团队成长。">
+<meta name="keywords" content="mrdsa4大赛,机器人与智能车赛事,青少年科技挑战">
+<link rel="canonical" href="https://www.mrdsa4.example/">
+<meta property="og:title" content="mrdsa4大赛_机器人与智能车赛事_青少年科技挑战">
+<meta property="og:description" content="mrdsa4大赛官方品牌站，聚焦机器人智能车赛事介绍、赛程发布、参赛指南、往届风采与最新资讯。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "mrdsa4大赛",
+  "alternateName": "MR-DSA4 机器人与智能车挑战赛",
+  "url": "https://www.mrdsa4.example/",
+  "description": "mrdsa4大赛聚焦机器人与智能车竞技，面向青少年与高校团队，提供赛季赛程、参赛指南、赛事资讯与作品的长期展示平台。",
+  "foundingDate": "2019-05-18",
+  "sameAs": [
+    "https://www.mrdsa4.example/news",
+    "https://www.mrdsa4.example/schedule"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "mrdsa4大赛",
+  "url": "https://www.mrdsa4.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.mrdsa4.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f5e7a;
+  --brand-dark:#0a4155;
+  --brand-light:#e6f3f7;
+  --accent:#f2a541;
+  --accent-dark:#c97f1c;
+  --ink:#152330;
+  --muted:#5b6b7a;
+  --line:#d7e2e8;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(15,94,122,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(92%,var(--maxw));margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.72rem;height:.72rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.nav a{
+  color:var(--ink);font-weight:600;font-size:.95rem;padding:.35rem .1rem;
+  border-bottom:2px solid transparent;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand-dark);cursor:pointer;
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(125deg,#0a4155 0%,#0f5e7a 55%,#177a99 100%);
+  padding:5.5rem 0 4.5rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(242,165,65,.28),transparent 42%),
+    radial-gradient(circle at 12% 88%,rgba(255,255,255,.14),transparent 40%);
+}
+.hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.25;margin:0 0 1rem}
+.hero h1 span{color:var(--accent)}
+.hero p.lead{font-size:1.05rem;color:#dff0f6;margin:0 0 1.8rem;max-width:34em}
+.hero-btns{display:flex;flex-wrap:wrap;gap:.85rem}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:.22s;text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#3a2400}
+.btn-primary:hover{background:#ffbb63;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.65);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;padding:.7rem;box-shadow:var(--shadow);
+}
+.hero-figure img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-caption{font-size:.82rem;color:#cfe9f2;margin:.55rem .2rem .1rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.8rem;position:relative;z-index:1}
+.stat{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.6rem;color:var(--accent);line-height:1.2}
+.stat span{font-size:.85rem;color:#d6ecf4}
+
+/* sections */
+section{padding:4.2rem 0}
+.section-head{max-width:48rem;margin-bottom:2.2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--brand);background:var(--brand-light);padding:.25rem .75rem;border-radius:999px;margin-bottom:.8rem;
+}
+h2{font-size:clamp(1.45rem,2.7vw,2.05rem);margin:0 0 .7rem;line-height:1.35;color:var(--brand-dark)}
+h3{font-size:1.12rem;margin:0 0 .5rem;color:var(--brand-dark)}
+.section-head p{color:var(--muted);margin:.3rem 0 0;font-size:.98rem}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 10px rgba(15,94,122,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b7d5df}
+.card p{color:var(--muted);font-size:.94rem;margin:.4rem 0 0}
+.card .num{
+  display:inline-flex;align-items:center;justify-content:center;width:2.3rem;height:2.3rem;
+  border-radius:10px;background:var(--brand-light);color:var(--brand);font-weight:800;margin-bottom:.7rem;
+}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-light);padding:.15rem .6rem;border-radius:999px;margin:.5rem .35rem 0 0;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);font-size:.85rem;font-weight:600;
+  padding:.42rem .95rem;border-radius:999px;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-input{
+  flex:1 1 220px;min-width:180px;padding:.55rem .95rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.9rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(15,94,122,.14)}
+.empty{color:var(--muted);font-size:.92rem;padding:1rem 0}
+
+.news-card{display:flex;flex-direction:column;gap:.6rem}
+.news-card .meta{font-size:.78rem;color:var(--muted);letter-spacing:.4px}
+.news-card h3{font-size:1.05rem;margin:0}
+.news-actions{display:flex;gap:.6rem;margin-top:auto;padding-top:.8rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:.8rem;font-weight:700;
+  padding:.35rem .8rem;border-radius:999px;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand);background:var(--brand-light)}
+.mini-btn.liked{background:#fff1e0;border-color:var(--accent);color:var(--accent-dark)}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand)}
+.mini-btn.folded{background:#f3f7f9;border-color:var(--brand);color:var(--brand-dark)}
+
+/* schedule timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line)}
+.tl-item{position:relative;padding:0 0 1.5rem;margin-left:.2rem}
+.tl-item::before{
+  content:"";position:absolute;left:-2.05rem;top:.45rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 1px var(--line);
+}
+.tl-item time{font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:.5px}
+.tl-item h3{margin:.15rem 0 .2rem;font-size:1rem}
+.tl-item p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* faq */
+.faq-list{display:grid;gap:.7rem}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+details.faq summary{
+  cursor:pointer;padding:.95rem 1.15rem;font-weight:700;font-size:.96rem;color:var(--brand-dark);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--accent-dark);font-weight:800;transition:.2s}
+details.faq[open] summary::after{content:"－"}
+details.faq[open] summary{background:var(--brand-light)}
+details.faq .faq-body{padding:0 1.15rem 1.05rem;color:var(--muted);font-size:.93rem}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.gallery figure{margin:0;border-radius:12px;overflow:hidden;background:#fff;border:1px solid var(--line)}
+.gallery img{aspect-ratio:16/11;object-fit:cover;transition:transform .35s}
+.gallery figure:hover img{transform:scale(1.06)}
+.gallery figcaption{font-size:.8rem;color:var(--muted);padding:.6rem .7rem}
+
+/* cta strip */
+.cta-strip{
+  background:linear-gradient(120deg,#0a4155,#14748f);
+  color:#fff;border-radius:18px;padding:2.4rem;display:grid;
+  grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+}
+.cta-strip h2{color:#fff;margin:0 0 .5rem}
+.cta-strip p{margin:0;color:#d3eaf2;font-size:.96rem}
+.cta-strip .btn-primary{justify-self:end}
+
+/* footer */
+.site-footer{background:#0c2a36;color:#bcd5de;padding:3.2rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p,.site-footer a{color:#a9c6d1;font-size:.9rem}
+.site-footer a:hover{color:var(--accent)}
+.footer-nav{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.82rem;color:#8fb0bd;
+}
+
+/* back to top */
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--brand-dark)}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:5.5rem;transform:translate(-50%,1.2rem);
+  background:#0c2a36;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:70;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero{padding:4rem 0 3.4rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .cta-strip{grid-template-columns:1fr}
+  .cta-strip .btn-primary{justify-self:start}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.8rem 1rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.2rem}
+  .nav a{display:block;padding:.65rem .3rem;border-bottom:1px solid var(--line)}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  section{padding:3.2rem 0}
+  .stats{grid-template-columns:1fr 1fr;gap:.7rem}
+  .stat strong{font-size:1.3rem}
+  .cta-strip{padding:1.8rem;border-radius:14px}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  .gallery{grid-template-columns:1fr}
+  .hero-btns .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="mrdsa4大赛 首页"><span class="dot" aria-hidden="true"></span>mrdsa4大赛</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">赛事概览</a></li>
+        <li><a href="#tracks">赛项设置</a></li>
+        <li><a href="#schedule">赛季日程</a></li>
+        <li><a href="#news">赛事资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">报名入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <h1>mrdsa4大赛 · 让每一次<span>机器人与智能车</span>的冲刺都被看见</h1>
+          <p class="lead">mrdsa4大赛是一项面向青少年与高校团队的机器人、智能车综合竞技赛事。我们以真实工程任务为舞台，用颗粒度清晰的赛制、公开透明的评分与长期沉淀的作品档案，帮助参赛者在设计、编程、调试与协作中完成一次完整的成长闭环。</p>
+          <div class="hero-btns">
+            <a class="btn btn-primary" href="#join">获取报名指引</a>
+            <a class="btn btn-ghost" href="#news">查看最新资讯</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://picsum.photos/seed/mrdsa4-arena/900/680" alt="mrdsa4大赛赛场中机器人智能车正在完成的赛道任务" width="900" height="680" loading="eager">
+          <figcaption class="hero-caption">mrdsa4大赛现场赛道，机器人与智能车协同完成指定任务</figcaption>
+        </figure>
+      </div>
+      <div class="stats" aria-label="mrdsa4大赛关键数据">
+        <div class="stat"><strong>8</strong><span>已成功举办赛季</span></div>
+        <div class="stat"><strong>1,200+</strong><span>累计参赛团队</span></div>
+        <div class="stat"><strong>6</strong><span>核心赛项赛道</span></div>
+        <div class="stat"><strong>42</strong><span>合作院校与单位</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">赛事概览</span>
+        <h2>mrdsa4大赛在做什么</h2>
+        <p>我们相信，真正有价值的科技竞赛不止于一场排名。mrdsa4大赛把“任务设计—结构搭建—算法调试—团队协作”串成一条完整链路，让参与者在可复现的规则中理解工程方法。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>真实任务驱动</h3>
+          <p>mrdsa4大赛的赛道任务取材于仓储分拣、巡检避障、路径规划等真实场景，参赛团队需要在有限时间内完成结构、电路与算法的整体权衡，而非只追求单一动作的完成度。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>公开透明的评分</h3>
+          <p>每个赛项都公布完整的评分细则与扣分项，现场成绩实时上屏，申诉通道与复核流程明确。评价体系清楚，队伍才能把精力放在优化而非猜测规则上。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>长期作品档案</h3>
+          <p>参赛作品的结构图、程序版本与调试记录会被整理成档案，赛后持续开放查阅。往届方案成为新队伍的重要参考，也让“经验”真正得以传承。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">04</span>
+          <h3>双导师陪伴机制</h3>
+          <p>mrdsa4大赛为每个入围团队匹配一名工程导师与一名高校志愿者，分别在技术路线与项目节奏上提供建议，避免队伍在长周期备赛中走偏或消耗过度。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">05</span>
+          <h3>低门槛参与</h3>
+          <p>赛事提供入门级套件清单与推荐方案，允许使用通用控制器与开源库。mrdsa4大赛希望把重点放在思考与迭代上，而不是采购预算的高低。</p>
+        </article>
+        <article class="card">
+          <span class="num" aria-hidden="true">06</span>
+          <h3>安全与规范并行</h3>
+          <p>现场设有电池管理、急停检查与结构安全复核环节，所有带电调试必须在指定区域完成。规范不是限制，而是让创新可以持续发生的基础。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tracks">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">赛项设置</span>
+        <h2>六大核心赛道，覆盖不同的技术深度</h2>
+        <p>mrdsa4大赛按年龄与任务复杂度划分赛道，团队可在报名时选择主赛道，并鼓励跨赛道交流经验。以下为各赛道的定位与考核重点。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>循迹竞速赛道</h3>
+          <p>以传感器阵列识别路径，考核直线加速、弯道稳定性与速度控制的平衡。评分同时关注完赛时间与赛道偏离次数，适合初次接触智能车的队伍建立基础认知。</p>
+          <span class="tag">入门友好</span><span class="tag">速度控制</span>
+        </article>
+        <article class="card">
+          <h3>视觉识别赛道</h3>
+          <p>要求智能车识别色块、标识牌与目标物，并在规定区域内完成分类投放。考核点在于成像稳定性、识别准确率与执行动作的可靠性，鼓励使用轻量化模型。</p>
+          <span class="tag">图像识别</span><span class="tag">稳定性</span>
+        </article>
+        <article class="card">
+          <h3>机械臂抓取赛道</h3>
+          <p>机器人需要在限定时间内完成多目标抓取与放置，结构刚度、末端执行器设计与运动轨迹规划缺一不可。mrdsa4大赛强调结构的可维护性，便于赛后改进。</p>
+          <span class="tag">结构设计</span><span class="tag">轨迹规划</span>
+        </article>
+        <article class="card">
+          <h3>多车协同赛道</h3>
+          <p>两台以上智能车通过通信完成任务接力与区域协作，考核通信时延、冲突避让与任务分配策略。该赛道对团队分工与调试纪律要求较高。</p>
+          <span class="tag">通信协同</span><span class="tag">任务分配</span>
+        </article>
+        <article class="card">
+          <h3>自主导航赛道</h3>
+          <p>在含障碍与岔路的场地中完成目标点巡航与实时避障，重点考察定位精度、路径重规划能力以及异常情况下的安全停车策略。</p>
+          <span class="tag">路径规划</span><span class="tag">避障</span>
+        </article>
+        <article class="card">
+          <h3>工程答辩赛道</h3>
+          <p>队伍提交设计报告并现场答辩，说明方案取舍、成本控制与失败迭代记录。mrdsa4大赛希望让“为什么这样做”与“做得怎么样”同样被认真评价。</p>
+          <span class="tag">设计文档</span><span class="tag">现场答辩</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">赛季日程</span>
+        <h2>2027 赛季 mrdsa4大赛关键节点</h2>
+        <p>赛季流程按“报名—初审—备赛—区域赛—总决赛”推进，各节点时间将提前在官网与公告同步，参赛团队可据此安排训练节奏。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-12-28">2026年12月28日</time>
+          <h3>赛季规则发布</h3>
+          <p>公布新赛季任务书、评分细则与安全规范，同时开放往届作品档案查阅入口，帮助团队完成赛前调研。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2027-01-15">2027年1月15日</time>
+          <h3>线上报名启动</h3>
+          <p>开放团队注册与赛道选择，提交基础信息后即可进入材料准备阶段。报名系统支持中途修改赛道一次。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2027-02-20">2027年2月20日</time>
+          <h3>方案初审截止</h3>
+          <p>团队提交结构方案与任务分解计划，评审组给出可行性反馈，并匹配对应的工程导师。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2027-04-18">2027年4月18日</time>
+          <h3>区域赛集中举行</h3>
+          <p>各赛区同步开赛，现场确认设备状态、完成赛道抽签并进行两轮成绩记录，取较优成绩参与排名。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2027-05-30">2027年5月30日</time>
+          <h3>总决赛与颁奖</h3>
+          <p>晋级队伍进入总决赛，同期举办作品展与工程答辩，评选综合奖项、技术创新奖与最佳协作团队。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">赛事资讯</span>
+        <h2>mrdsa4大赛最新动态</h2>
+        <p>这里汇总规则更新、赛区安排与现场报道。可以使用下方标签与搜索框筛选你关心的内容，资讯卡片支持点赞与收藏，方便赛后回看。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="资讯筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="rule">规则</button>
+        <button class="chip" data-cat="scene">现场</button>
+        <button class="chip" data-cat="team">团队</button>
+        <button class="chip" data-cat="tech">技术</button>
+        <input class="search-input" id="newsSearch" type="search" placeholder="搜索标题或关键词，如 视觉、赛道" aria-label="搜索赛事资讯">
+      </div>
+
+      <div class="grid grid-3" id="newsGrid">
+
+        <article class="card news-card" data-cat="rule" data-keywords="规则 赛制 评分 更新">
+          <div class="meta">2026-12-20 · 规则公告</div>
+          <h3>评分细则更新：视觉赛道新增稳定性加分项</h3>
+          <p>新赛季视觉识别赛道增加“连续识别成功率”指标，占该赛道总分的一成，鼓励团队关注光照变化下的鲁棒表现，而非单纯堆砌识别速度。</p>
+          <div class="news-actions">
+            <button class="mini-btn like-btn" data-count="26">♡ 点赞 <span>26</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card news-card" data-cat="scene" data-keywords="区域赛 现场 抽签 赛道">
+          <div class="meta">2026-12-16 · 现场报道</div>
+          <h3>华东赛区赛道抽签结果公布</h3>
+          <p>华东赛区共设四条抽签赛道，其中两条包含斜坡与动态障碍。承办方已完成赛前场地压力测试，并公布设备检修工位分布。</p>
+          <div class="news-actions">
+            <button class="mini-btn like-btn" data-count="18">♡ 点赞 <span>18</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card news-card" data-cat="team" data-keywords="团队 备赛 调试 协作">
+          <div class="meta">2026-12-11 · 团队故事</div>
+          <h3>一支初次参赛队伍的九十天调试日志</h3>
+          <p>来自三所不同学校的学生临时组队，从结构返工到程序回滚，他们用版本记录把每一次失败都变成可查阅的资产，最终在区域赛稳住成绩。</p>
+          <div class="news-actions">
+            <button class="mini-btn like-btn" data-count="41">♡ 点赞 <span>41</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card news-card" data-cat="tech" data-keywords="技术 视觉 模型 轻量化">
+          <div class="meta">2026-12-08 · 技术解析</div>
+          <h3>轻量化视觉方案在智能车上的落地要点</h3>
+          <p>受限于车载算力，团队需要在小尺寸输入、帧率控制与误检抑制之间取得平衡。本期解析给出三类常见调参路径与现场踩坑提示。</p>
+          <div class="news-actions">
+            <button class="mini-btn like-btn" data-count="33">♡ 点赞 <span>33</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card news-card" data-cat="rule" data-keywords="安全 电池 急停 规范">
+          <div class="meta">2026-12-03 · 规则公告</div>
+          <h3>安全复核流程细化：带电调试区域再明确</h3>
+          <p>所有带电调试须在指定工位完成，急停装置需在结构外露处可见可达。复核不通过时，队伍可现场整改后重新提交检查。</p>
+          <div class="news-actions">
+            <button class="mini-btn like-btn" data-count="15">♡ 点赞 <span>15</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card news-card" data-cat="scene" data-keywords="总决赛 颁奖 作品展 答辩">
+          <div class="meta">2026-11-27 · 现场报道</div>
+          <h3>上赛季总决赛作品展吸引超两千人次参观</h3>
+          <p>参展作品覆盖抓取、巡检与协同三类任务，现场设置观众体验区。多支队伍在答辩环节展示了完整的迭代记录，成为交流热点。</p>
+          <div class="news-actions">
+            <button class="mini-btn like-btn" data-count="22">♡ 点赞 <span>22</span></button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的资讯，试试更换关键词，例如“视觉”“团队”“规则”。</p>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">往届风采</span>
+        <h2 id="galleryTitle">镜头里的 mrdsa4大赛</h2>
+        <p>从备赛工位到赛道终点，这些画面记录了参赛团队的日常。每一张图片都对应一个真实任务场景，也对应一段反复调试的时间。</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://picsum.photos/seed/mrdsa4-1/640/440" alt="mrdsa4大赛备赛工位上团队正在调试机械臂结构" loading="lazy" width="640" height="440">
+          <figcaption>工位调试：机械臂末端执行器的反复调整</figcaption>
+        </figure>
+        <figure>
+          <img src="https://picsum.photos/seed/mrdsa4-2/640/440" alt="智能车在mrdsa4大赛赛道上完成弯道循迹任务" loading="lazy" width="640" height="440">
+          <figcaption>赛道实况：智能车通过连续弯道</figcaption>
+        </figure>
+        <figure>
+          <img src="https://picsum.photos/seed/mrdsa4-3/640/440" alt="mrdsa4大赛现场裁判正在进行设备安全复核" loading="lazy" width="640" height="440">
+          <figcaption>赛前复核：安全规范逐项检查</figcaption>
+        </figure>
+        <figure>
+          <img src="https://picsum.photos/seed/mrdsa4-4/640/440" alt="参赛团队在mrdsa4大赛答辩环节展示设计报告" loading="lazy" width="640" height="440">
+          <figcaption>工程答辩：团队讲解方案取舍</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>参赛前你最想确认的几件事</h2>
+        <p>以下问题整理自往届队伍的咨询记录。点击条目即可展开查看，若仍有疑问，可通过页脚联系方式与赛事办公室沟通。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>mrdsa4大赛对参赛人数与年龄有什么要求？</summary>
+          <div class="faq-body">每个团队建议 3 至 6 人，可跨校组队。青少年组与高校组分别设置赛道，报名时需提交成员学籍信息，用于赛道匹配与保险备案。</div>
+        </details>
+        <details class="faq">
+          <summary>是否必须使用指定套件？</summary>
+          <div class="faq-body">不强制。mrdsa4大赛允许使用通用控制器、传感器与开源算法库，但需符合安全规范，并在初审阶段提交主要器件清单，便于现场复核。</div>
+        </details>
+        <details class="faq">
+          <summary>现场设备故障如何处理？</summary>
+          <div class="faq-body">每支队伍在每轮比赛中拥有一次故障处理机会，需在裁判许可下进入维修区完成检查或更换易损件，处理时间计入该轮总时长。</div>
+        </details>
+        <details class="faq">
+          <summary>成绩排名与申诉流程是怎样的？</summary>
+          <div class="faq-body">成绩实时上屏，队伍可在成绩公布后三十分钟内提交申诉。复核由未参与该轮评分的裁判组完成，结论以书面形式反馈。</div>
+        </details>
+        <details class="faq">
+          <summary>如何获取往届作品档案？</summary>
+          <div class="faq-body">在报名系统中完成团队注册后，可申请查阅对应赛道的往届方案档案，用于赛前调研与技术路线参考，档案内容不含评分信息。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-strip">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#fff">报名入口</span>
+          <h2>准备好让你的队伍出现在 mrdsa4大赛的赛道上了吗</h2>
+          <p>新赛季报名通道将于 2027 年 1 月 15 日开启。现在可以先完成规则阅读与往届档案浏览，提前确定主赛道与人员分工，报名时会更从容。</p>
+        </div>
+        <button class="btn btn-primary" id="shareBtn" type="button">复制页面链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>mrdsa4大赛</h3>
+        <p>mrdsa4大赛是面向青少年与高校团队的机器人与智能车综合竞技赛事，坚持公开规则、透明评分与长期作品沉淀，让工程能力在真实任务中被看见。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-nav">
+          <li><a href="#about">赛事概览</a></li>
+          <li><a href="#tracks">赛项设置</a></li>
+          <li><a href="#schedule">赛季日程</a></li>
+          <li><a href="#news">赛事资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与支持</h3>
+        <ul class="footer-nav">
+          <li><a href="mailto:office@mrdsa4.example">office@mrdsa4.example</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">报名指引</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 mrdsa4大赛 赛事组委会</span>
+      <span>更新于 2026年12月24日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 资讯筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .news-card'));
+  var search = document.getElementById('newsSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible > 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.dataset.count, 10);
+      if(btn.classList.toggle('liked')){
+        n += 1;
+        btn.firstChild.nodeValue = '♥ 点赞 ';
+        showToast('已点赞，感谢你的支持');
+      }else{
+        n -= 1;
+        btn.firstChild.nodeValue = '♡ 点赞 ';
+        showToast('已取消点赞');
+      }
+      btn.dataset.count = n;
+      span.textContent = n;
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏，可在赛后回看');
+      }else{
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
